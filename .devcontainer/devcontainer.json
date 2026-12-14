@@ -1,0 +1,13 @@
+{
+  "name": "CIT 313 Tic Tac Toe",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "forwardPorts": [
+    3000
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Tic Tac Toe",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
